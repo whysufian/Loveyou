@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>For You 🌹</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Floating roses -->
+  <div class="floating-roses"></div>
+
+  <!-- Section 1 -->
+  <section class="section active">
+    <h1>I couldn’t give you roses yesterday 🌹</h1>
+      Not because I forgot,  
+      but because sometimes life gets in the way. 
+      <br><br>
+      And you still deserve something beautiful.
+    </p>
+    <button onclick="nextSection()">Continue</button>
+  </section>
+
+  <!-- Section 2 : Rose Day -->
+  <section class="section">
+    <div class="rose-wrapper">
+      <div class="rose">
+        <div class="petals">
+          <span></span><span></span><span></span><span></span>
+        </div>
+      </div>
+    </div>
+
+    <h1>Happy Belated Rose Day Jaanu</h1>
+    <p>
+      If I could, I’d give you a thousand roses.  
+      Until then, this one is mine, just for you.
+    </p>
+    <button onclick="nextSection()">There’s more</button>
+  </section>
+
+  <!-- Section 3 : Propose Day -->
+  <section class="section">
+    <h1>And today, it’s Propose Day! ❤️</h1>
+    <p>
+      I won’t overthink it.  
+      I won’t make it dramatic.  
+      I’ll just say what I feel.
+    </p>
+    <button onclick="nextSection()">Tell me</button>
+  </section>
+
+  <!-- Section 4 : Final -->
+  <section class="section">
+    <h1>Will you keep choosing me?</h1>
+    <p>
+      On ordinary days.  
+      On hard days.  
+      On all the days in between.
+    </p>
+    <button class="yes" onclick="acceptProposal()">Always 💖</button>
+    <p id="final-message" class="final-message">I love you Saaru ❤️</p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
